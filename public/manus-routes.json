@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "Twitter Clone" },
+    { "path": "/auth/callback", "title": "Sign in · Twitter Clone" }
+  ]
+}
